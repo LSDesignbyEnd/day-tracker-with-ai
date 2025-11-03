@@ -1,0 +1,7 @@
+{
+  "name": "Day Tracker with A I ",
+  "description": "An intelligent daily planner with a to-do list, calendar, expense tracker with AI categorization, bill reminders, and a contacts list. Use your voice to add entries and stay organized.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
